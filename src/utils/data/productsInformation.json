@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Product A",
+    "category": {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronics Category description"
+    },
+    "price": 100,
+    "description": "Description for Product A"
+  },
+  {
+    "id": 2,
+    "name": "Product B",
+    "category": {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronics Category description"
+    },
+    "price": 150,
+    "description": "Description for Product B"
+  },
+  {
+    "id": 3,
+    "name": "Product C",
+    "category": {
+      "id": 2,
+      "name": "Clothing",
+      "description": "Clothing Category description"
+    },
+    "price": 200,
+    "description": "Description for Product C"
+  },
+  {
+    "id": 4,
+    "name": "Product D",
+    "category": {
+      "id": 2,
+      "name": "Clothing",
+      "description": "Clothing Category description"
+    },
+    "price": 250,
+    "description": "Description for Product D"
+  },
+  {
+    "id": 5,
+    "name": "Product E",
+    "category": {
+      "id": 3,
+      "name": "Home & Garden",
+      "description": "Home & Garden Category description"
+    },
+    "price": 300,
+    "description": "Description for Product E"
+  },
+  {
+    "id": 6,
+    "name": "Product F",
+    "category": {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronics Category description"
+    },
+    "price": 350,
+    "description": "Description for Product F"
+  },
+  {
+    "id": 7,
+    "name": "Product G",
+    "category": {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronics Category description"
+    },
+    "price": 400,
+    "description": "Description for Product G"
+  },
+  {
+    "id": 8,
+    "name": "Product H",
+    "category": {
+      "id": 1,
+      "name": "Electronics",
+      "description": "Electronics Category description"
+    },
+    "price": 450,
+    "description": "Description for Product H"
+  }
+]
